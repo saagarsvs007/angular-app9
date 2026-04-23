@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: angular-app9
+  description: Angular app created using Backstage
+  annotations:
+    github.com/project-slug: saagarsvs05/angular-app9
+spec:
+  type: service
+  lifecycle: experimental
+  owner: development
